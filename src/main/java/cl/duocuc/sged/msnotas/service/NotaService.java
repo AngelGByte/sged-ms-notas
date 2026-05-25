@@ -9,7 +9,6 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.stream.Collectors;
 
-// PATRÓN: Service Layer — lógica de negocio desacoplada del controlador
 @Service
 public class NotaService {
 

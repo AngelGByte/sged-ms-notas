@@ -7,7 +7,6 @@ import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
-// PATRÓN: Repository Pattern
 @Repository
 public interface NotaRepository extends JpaRepository<Nota, Long> {
 
